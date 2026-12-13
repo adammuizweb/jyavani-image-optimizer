@@ -94,7 +94,7 @@ $formatLabels = [
           'no_upscale' => jyio_t('Never upscale images'),
           'only_if_smaller' => jyio_t('Keep the result only when it is smaller'),
         ] as $key => $label): ?>
-          <label class="jyio-check"><input type="checkbox" name="<?= jyio_h($key) ?>" value="1"<?= $config[$key] ? ' checked' : '' ?>><span><?= jyio_h($label) ?></span></label>
+          <label class="jyio-check"><input type="checkbox" class="adam-choice" name="<?= jyio_h($key) ?>" value="1"<?= $config[$key] ? ' checked' : '' ?>><span><?= jyio_h($label) ?></span></label>
         <?php endforeach; ?>
         <label>
           <span><?= jyio_h(jyio_t('When optimization is unavailable or fails')) ?></span>
