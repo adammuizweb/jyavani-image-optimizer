@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.2 - 2026-12-15
+
+- Keep settings fields, switches, checkboxes, buttons, and status indicators readable in dark dashboard themes.
+- Use the canonical `jyavani.org` plugin and Store URLs.
+
 ## 0.2.1 - 2026-11-26
 
 - Keep opaque WebP and AVIF sources opaque when Imagick recompresses them.

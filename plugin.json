@@ -1,17 +1,17 @@
 {
   "name": "jyavani-image-optimizer",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "title": "Jyavani Image Optimizer",
   "description": "Resize and optimize uploads with optional PNG conversion to JPEG, WebP, or AVIF.",
   "author": "Adam Muiz",
-  "author_uri": "https://jyavani.com/member/adammuiz/",
-  "plugin_uri": "https://jyavani.com/plugin/jyavani-image-optimizer/",
+  "author_uri": "https://jyavani.org/member/adammuiz/",
+  "plugin_uri": "https://jyavani.org/plugin/jyavani-image-optimizer/",
   "homepage": "https://github.com/adammuizweb/jyavani-image-optimizer",
   "github_url": "https://github.com/adammuizweb/jyavani-image-optimizer",
   "license": "MIT",
   "icon": "icon.svg",
   "store": {
-    "url": "https://jyavani.com/plugin-store",
+    "url": "https://jyavani.org/plugin-store",
     "slug": "jyavani-image-optimizer"
   },
   "requires": {
