@@ -1,6 +1,11 @@
 <?php
 declare(strict_types=1);
 require __DIR__ . '/_bootstrap.php';
+require_once dirname(__DIR__) . '/includes/integration.php';
+
+jyio_test_check(jyio_processing_fields(['another'=>['resize']]) === [
+    'another'=>['resize'], JYIO_PLUGIN_NAME=>['optimize'],
+], 'only the optimization switch is transient, preserving other extension declarations');
 
 $root = dirname(__DIR__);
 $plugin = (string)file_get_contents($root . '/plugin.php');

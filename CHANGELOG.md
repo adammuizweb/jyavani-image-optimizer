@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.3 - 2026-12-16
+
+- Declare the per-upload optimization switch as processing-only so compatible Core versions can reuse identical output without dropping persistent metadata.
+
 ## 0.2.2 - 2026-12-15
 
 - Keep settings fields, switches, checkboxes, buttons, and status indicators readable in dark dashboard themes.

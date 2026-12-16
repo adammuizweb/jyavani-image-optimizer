@@ -22,6 +22,12 @@ function jyio_media_upload_preprocess(string $stagePath, array $descriptor, arra
     }
 }
 
+function jyio_processing_fields(array $fields): array
+{
+    $fields[JYIO_PLUGIN_NAME] = ['optimize'];
+    return $fields;
+}
+
 function jyio_media_admin_upload_fields(array $context, PDO $pdo): void
 {
     static $styled = false;

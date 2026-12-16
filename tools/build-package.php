@@ -2,7 +2,6 @@
 declare(strict_types=1);
 
 $root = dirname(__DIR__);
-$output = $argv[1] ?? '/tmp/opencode/jyavani-image-optimizer-0.2.2.zip';
 $manifest = json_decode((string)file_get_contents($root . '/plugin.json'), true, 32, JSON_THROW_ON_ERROR);
 $name = (string)($manifest['name'] ?? '');
 $version = (string)($manifest['version'] ?? '');
@@ -10,6 +9,7 @@ if ($name !== 'jyavani-image-optimizer'
     || preg_match('/\A\d+\.\d+\.\d+(?:[-+][0-9A-Za-z.-]+)?\z/D', $version) !== 1) {
     throw new RuntimeException('Invalid plugin identity or version.');
 }
+$output = $argv[1] ?? '/tmp/opencode/' . $name . '-' . $version . '.zip';
 $allowed = [
     'plugin.json',
     'plugin.php',

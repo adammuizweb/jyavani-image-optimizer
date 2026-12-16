@@ -25,6 +25,7 @@ Imagick and GD are intentionally optional package requirements. The plugin detec
 - Always applies required dimension or orientation changes even when that output is larger.
 - Leaves APNG, animated WebP, AVIF sequences, and multi-frame Imagick images unchanged.
 - Lets uploaders opt out per image on both Core media upload surfaces.
+- On Core 2.3.220 or newer, the optimization switch alone no longer prevents reuse of identical output with matching access settings. Earlier Core versions retain their previous duplicate handling.
 - Uses Core's atomic rewrite helper, after which Core revalidates the image.
 
 The default failure policy keeps the original upload. Administrators can instead reject an upload with a generic translated error when the selected backend cannot process its format or optimization fails.
@@ -49,7 +50,7 @@ Run all checks:
 for file in $(find . -name '*.php' -type f); do php -l "$file"; done
 for test in tests/*_contract.php; do php "$test"; done
 php tests/contract.php
-php tools/build-package.php /tmp/opencode/jyavani-image-optimizer-0.2.2.zip
+php tools/build-package.php /tmp/opencode/jyavani-image-optimizer-0.2.3.zip
 ```
 
 The package builder uses an explicit allowlist and creates a flat plugin ZIP, with `plugin.json` at its root.

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 if (!defined('PLUGIN_SYSTEM_LOADED')) return;
 
-const JYIO_VERSION = '0.2.2';
+const JYIO_VERSION = '0.2.3';
 const JYIO_PLUGIN_NAME = 'jyavani-image-optimizer';
 const JYIO_SETTING_KEY = 'jyavani_image_optimizer_config';
 const JYIO_PERMISSION = 'plugin.jyavani-image-optimizer.settings.manage';
@@ -22,6 +22,7 @@ require_once __DIR__ . '/includes/optimizer.php';
 require_once __DIR__ . '/includes/integration.php';
 
 add_action('media_upload_preprocess', 'jyio_media_upload_preprocess', 10);
+add_filter('media_upload_processing_fields', 'jyio_processing_fields', 10);
 add_action('media_admin_upload_fields', 'jyio_media_admin_upload_fields', 10);
 add_action('admin_head', 'jyio_admin_assets', 10);
 add_action('plugin_uninstall', 'jyio_uninstall', 10);
